@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 2,
+  "appVersion": {
+    "minAppVersion": "1.0.0",
+    "latestVersion": "1.0.0",
+    "forceUpdate": false,
+    "updateURL": "https://play.google.com/store/apps/details?id=com.sugeshk.docuark"
+  },
+  "ads": {
+    "enabled": false,
+    "forceDisabled": true,
+    "placements": [],
+    "removedInVersion": "1.5.0",
+    "adNetwork": "adsense",
+    "adUnitId": "",
+    "refreshInterval": 60000
+  },
+  "features": {
+    "qr": true,
+    "ocr": true,
+    "print": true,
+    "bulkActions": true,
+    "export": true,
+    "ocrTextSave": true,
+    "searchFilters": true,
+    "tagChips": true
+  },
+  "templatesVersion": "2026.09",
+  "maintenance": {
+    "enabled": false,
+    "message": "DOCU ARK is under maintenance. Your data is safe.",
+    "allowOfflineAccess": true
+  },
+  "notice": null,
+  "pro": {
+    "enabled": false,
+    "price": "₹99",
+    "features": [
+      "noAds"
+    ]
+  }
+}
